@@ -369,6 +369,8 @@ class CoxProportionalHazard(_SurvivalPredictBase, _ProportionalHazardBase):
             times = times[argsort]
             events = events[argsort]
             X = X[argsort]
+            if strata is not None:
+                strata = strata[argsort]
             if use_left_censorship:
                 times_start = times_start[argsort]
 

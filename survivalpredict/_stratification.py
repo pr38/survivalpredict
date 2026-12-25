@@ -225,8 +225,8 @@ def get_index_per_not_censored_times(time, events):
             last_time = t
 
         elif t != last_time:
-            current_index = 0
-            indexes.append(current_index)
+            indexes.append(0)
+            current_index = 1 if not_censored else 0
         else:
             indexes.append(0)    
             
